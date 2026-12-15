@@ -7,7 +7,7 @@
 - Pratyush Srivastava — National Forensic Sciences University (NFSU)
 
 ## Conference status
-Accepted for presentation at Winter School 2026, Delhi School of Economics, University of Delhi, scheduled for 11–13 December 2026. Acceptance is for presentation, not journal publication.
+Presented at Winter School 2026, Delhi School of Economics, University of Delhi, on 12th of December 2026.
 
 ## Research overview
 The study separates historical associations between inflation and Fama–French three-factor exposures from the predictive usefulness of macroeconomic variables. It compares India and the United States over 121 matched months (September 2015–September 2025), using moving-block bootstrap inference and qualified pseudo-out-of-sample, purged walk-forward ridge forecasts.
