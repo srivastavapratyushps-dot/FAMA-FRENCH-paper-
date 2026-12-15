@@ -15,8 +15,7 @@ The study separates historical associations between inflation and Fama–French 
 The primary joint tests do not reject constant Small Value loadings in either market. Forecast improvements are uneven, sensitive to country and target definitions, and do not establish a tradable strategy or causality.
 
 ## Manuscript
-62-page working paper. The original PDF is not yet attached to this repository. Its SHA-256 checksum is:
-`1a0f3fc47cb1efe499239b4e803e4e5240c8e7ee818040c87d3b4d1bf1a21d23`
+62-page working paper.
 
 ## Suggested citation
 Mukhopadhyay, D., & Srivastava, P. (2026). *Macroeconomic Conditions and Fama–French Exposures in India and the U.S.* Working paper, 9 October 2026.
